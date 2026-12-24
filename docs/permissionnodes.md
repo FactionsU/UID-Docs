@@ -2,13 +2,13 @@
 
 !!! note "Looking for `/f set perm`? [Click here](permissions.md)"
 
-Below is a full list of all permission nodes. See `factions.kit.halfplayer` for the ones granted by default.
+Below is a full list of all permission nodes. See `factions.kit.fullplayer` for the ones granted by default.
 It is suggested that you grant at least `factions.kit.halfmod` to staff.
 
 | Permission Node               | Description                                                        |
 |-------------------------------|--------------------------------------------------------------------|
 | factions.admin                | hand over your admin rights                                        |
-| factions.admin.any            | give or revoke admin status for any player in any faction          |
+| factions.admin.set.explosions | forcibly disable explosions for a faction                          |
 | factions.ahome                | Ability to send players to their faction home.                     |
 | factions.announce             | announce things to the peasants                                    |
 | factions.autoclaim            | auto-claim land as you walk around                                 |
@@ -21,25 +21,30 @@ It is suggested that you grant at least `factions.kit.halfmod` to staff.
 | factions.claim                | claim land where you are standing                                  |
 | factions.claim.fill           | claim filling in a shape                                           |
 | factions.claim.radius         | claim land in a large radius                                       |
-| factions.config               | change a conf.json setting                                         |
 | factions.confirm              | confirmation of various commands                                   |
 | factions.coords               | Send coordinates to your teammates                                 |
 | factions.create               | create a new faction                                               |
 | factions.debug                | Use /f debug                                                       |
+| factions.defaultrank          | set the rank new members of your faction get                       |
 | factions.deinvite             | remove a pending invitation                                        |
 | factions.delhome              | unset the faction home                                             |
 | factions.description          | change the faction description                                     |
 | factions.disband              | disband a faction                                                  |
 | factions.disband.any          | disband another faction                                            |
-| factions.dontlosepoweroffline | Don't lose power for being offline.                                |
 | factions.dtr                  | view your faction's DTR                                            |
+| factions.dtr.any              | view other factions' DTR                                           |
+| factions.dues                 | configure daily faction dues                                       |
 | factions.fly                  | Allow use of /f fly                                                |
 | factions.fly.auto             | Allow use of /f fly auto                                           |
+| factions.fly.safezone         | Allow faction flight in safe zones                                 |
+| factions.fly.trails           | Use /f fly trails (and `factions.fly.trails.<effect>` per effect)  |
+| factions.fly.warzone          | Allow faction flight in war zones                                  |
+| factions.fly.wilderness       | Allow faction flight in the wilderness                             |
 | factions.force.join           | Allow use of /fa force join                                        |
 | factions.force.role           | Allow use of /fa force role                                        |
+| factions.get                  | Look up faction details with /fa get                               |
 | factions.grace.set            | set grace                                                          |
 | factions.grace.view           | view grace status                                                  |
-| factions.help                 | display a help page                                                |
 | factions.home                 | teleport to the faction home                                       |
 | factions.invite               | invite a player to your faction                                    |
 | factions.join                 | join a faction                                                     |
@@ -52,8 +57,8 @@ It is suggested that you grant at least `factions.kit.halfmod` to staff.
 | factions.listclaims.other     | List claims of other factions                                      |
 | factions.managesafezone       | claim land as a safe zone and build/destroy within safe zones      |
 | factions.managewarzone        | claim land as a war zone and build/destroy within war zones        |
-| factions.map                  | show the territory map, and set optional auto update               |
-| factions.mapheight            | Set your /f map height.                                            |
+| factions.map                  | show the territory map                                             |
+| factions.map.auto             | set optional auto update for map                                   |
 | factions.modifydtr            | modify other factions' DTR                                         |
 | factions.modifypower          | modify other player's power                                        |
 | factions.money.balance        | show your factions current money balance                           |
@@ -61,6 +66,7 @@ It is suggested that you grant at least `factions.kit.halfmod` to staff.
 | factions.money.deposit        | deposit money into a faction bank                                  |
 | factions.money.f2f            | transfer money from faction to faction                             |
 | factions.money.f2p            | transfer money from faction to player                              |
+| factions.money.modify         | modify any faction's bank balance                                  |
 | factions.money.withdraw       | withdraw money from your faction bank                              |
 | factions.money.withdraw.any   | withdraw money from your factions other than your own              |
 | factions.monitorlogins        | monitor join and leaves of faction members                         |
@@ -74,19 +80,21 @@ It is suggested that you grant at least `factions.kit.halfmod` to staff.
 | factions.promote              | promote members                                                    |
 | factions.relation             | set relation wish to another faction                               |
 | factions.reload               | reload data file(s) from disk                                      |
+| factions.rent                 | view factions with outstanding rent debt                           |
 | factions.save                 | save all data to disk                                              |
 | factions.scoreboard           | ability to toggle scoreboards                                      |
 | factions.seechunk             | see the chunk you stand in                                         |
 | factions.sethome              | set the faction home                                               |
-| factions.setmaxvault          | Set a faction's max vaults.                                        |
 | factions.setpeaceful          | designate a faction as peaceful                                    |
 | factions.setpermanent         | designate a faction as permanent                                   |
 | factions.setpermanentpower    | set permanent power for a faction                                  |
+| factions.setrentexempt        | designate a faction as exempt from rent                            |
 | factions.setwarp              | set a warp for your faction                                        |
 | factions.shield               | use the shield feature                                             |
 | factions.show                 | show faction information                                           |
 | factions.show.bypassexempt    | show exempt faction information                                    |
 | factions.showinvites          | show pending invites to your faction                               |
+| factions.status               | show the status of your faction's members                          |
 | factions.stuck                | teleports player outside a faction                                 |
 | factions.tag                  | change the faction tag                                             |
 | factions.title                | set or remove a players title                                      |
@@ -94,47 +102,55 @@ It is suggested that you grant at least `factions.kit.halfmod` to staff.
 | factions.tnt.deposit          | Deposit to TNT bank                                                |
 | factions.tnt.fill             | Use TNT fill command                                               |
 | factions.tnt.info             | Get TNT information                                                |
+| factions.tnt.modify           | Modify a faction's TNT bank                                        |
 | factions.tnt.siphon           | Use TNT siphon command                                             |
 | factions.tnt.withdraw         | Withdraw from TNT bank                                             |
 | factions.top                  | sort factions                                                      |
 | factions.unclaim              | unclaim the land where you are standing                            |
+| factions.unclaim.fill         | unclaim land by filling a connected area                           |
 | factions.unclaimall           | unclaim all of your factions land                                  |
 | factions.updates              | Be informed of available updates to the plugin                     |
 | factions.upgrades             | Show faction upgrades                                              |
 | factions.upgrades.manage      | Manage upgrade configuration via `/fa upgrades` (Paper only)       |
 | factions.vault                | Access faction vault.                                              |
+| factions.warmups.exempt       | Skip the warmup of teleports and flight                            |
 | factions.warp                 | access your faction warps                                          |
 
 ## Parent modes
 
 There are some permission nodes that grant a wide set of nodes.
 
-| factions.kit.admin    |
-|-----------------------|
-| factions.kit.mod      |
-| factions.lock         |
-| factions.reload       |
-| factions.save         |
-| factions.modifypower  |
-| factions.ahome        |
-| factions.setmaxvaults |
-| factions.updates      |
-| factions.debug        |
+| factions.kit.admin       |
+|--------------------------|
+| factions.kit.mod         |
+| factions.reload          |
+| factions.save            |
+| factions.modifypower     |
+| factions.ahome           |
+| factions.updates         |
+| factions.debug           |
+| factions.autosave        |
+| factions.fly.safezone    |
+| factions.fly.warzone     |
+| factions.fly.wilderness  |
+| factions.force.join      |
+| factions.modifydtr       |
+| factions.money.modify    |
+| factions.rent            |
+| factions.upgrades.manage |
 
-| factions.kit.mod           |
-|----------------------------|
-| factions.kit.halfmod       |
-| factions.disband.any       |
-| factions.setpeaceful       |
-| factions.setpermanent      |
-| factions.setpermanentpower |
-| factions.powerboost        |
-| factions.sethome.any       |
-| factions.money.*           |
-| factions.join.any          |
-| factions.join.others       |
-| factions.admin.any         |
-| factions.mod.any           |
+| factions.kit.mod              |
+|-------------------------------|
+| factions.kit.halfmod          |
+| factions.disband.any          |
+| factions.setpeaceful          |
+| factions.setpermanent         |
+| factions.setpermanentpower    |
+| factions.powerboost           |
+| factions.money.*              |
+| factions.admin.set.explosions |
+| factions.grace.set            |
+| factions.setrentexempt        |
 
 | factions.kit.halfmod       |
 |----------------------------|
@@ -143,12 +159,11 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.managewarzone     |
 | factions.bypass            |
 | factions.kick.any          |
-| factions.ownershipbypass   |
 | factions.chatspy           |
 | factions.show.bypassexempt |
-| factions.force.join        |
 | factions.force.role        |
 | factions.tnt.modify        |
+| factions.get               |
 
 | factions.kit.fullplayer |
 |-------------------------|
@@ -163,19 +178,19 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.ban                |
 | factions.chat               |
 | factions.claim              |
-| factions.claim.line         |
 | factions.claim.radius       |
-| factions.coleader           |
 | factions.confirm            |
 | factions.coords             |
+| factions.defaultrank        |
 | factions.deinvite           |
 | factions.delhome            |
 | factions.description        |
 | factions.disband            |
 | factions.dtr                |
+| factions.dtr.any            |
+| factions.dues               |
 | factions.fly                |
 | factions.grace.view         |
-| factions.help               |
 | factions.home               |
 | factions.invite             |
 | factions.join               |
@@ -184,8 +199,7 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.link               |
 | factions.list               |
 | factions.map                |
-| factions.mapheight          |
-| factions.mod                |
+| factions.map.auto           |
 | factions.money.kit.standard |
 | factions.monitorlogins      |
 | factions.near               |
@@ -202,6 +216,7 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.shield             |
 | factions.show               |
 | factions.showinvites        |
+| factions.status             |
 | factions.stuck              |
 | factions.tag                |
 | factions.title              |
@@ -210,7 +225,6 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.unclaimall         |
 | factions.upgrades           |
 | factions.vault              |
-| factions.version            |
 
 | factions.money.kit.standard |
 |-----------------------------|
@@ -220,7 +234,6 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.money.withdraw     |
 | factions.money.f2f          |
 | factions.money.f2p          |
-| factions.money.p2f          |
 
 | factions.money.*            |
 |-----------------------------|
@@ -231,4 +244,3 @@ There are some permission nodes that grant a wide set of nodes.
 | factions.money.withdraw.any |
 | factions.money.f2f          |
 | factions.money.f2p          |
-| factions.money.p2f          |

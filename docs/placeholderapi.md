@@ -34,19 +34,21 @@ The rest of the placeholders should be usable by any plugin supporting placehold
 
 ### Players
 
-| Player Placeholder              | Description                                                        |
-|---------------------------------|--------------------------------------------------------------------|
-| %factionsuuid_player_name%      | The player's name                                                  |
-| %factionsuuid_player_lastseen%  | Last time the player was seen on the server or their online status |
-| %factionsuuid_player_group%     | Player's permission group                                          |
-| %factionsuuid_player_balance%   | Player's money                                                     |
-| %factionsuuid_player_power%     | Player's power                                                     |
-| %factionsuuid_player_maxpower%  | Max power a player can have                                        |
-| %factionsuuid_player_kills%     | Kills by this player                                               |
-| %factionsuuid_player_deaths%    | Deaths by this player                                              |
-| %factionsuuid_player_role%      | Player's faction role                                              |
-| %factionsuuid_player_role_name% | Player's faction role's name                                       |
-| %factionsuuid_player_map_#%     | Sidebar map (replace # with row number starting with 1)            |
+| Player Placeholder                   | Description                                                        |
+|--------------------------------------|--------------------------------------------------------------------|
+| %factionsuuid_player_name%           | The player's name                                                  |
+| %factionsuuid_player_title%          | The player's title, blank if not in a faction                      |
+| %factionsuuid_player_name_and_title% | The player's name and title, or just name if not in a faction      |
+| %factionsuuid_player_factionless%    | Text (customizable) shown only if the player is not in a faction   |
+| %factionsuuid_player_lastseen%       | Last time the player was seen on the server or their online status |
+| %factionsuuid_player_balance%        | Player's money                                                     |
+| %factionsuuid_player_power%          | Player's power                                                     |
+| %factionsuuid_player_maxpower%       | Max power a player can have                                        |
+| %factionsuuid_player_kills%          | Kills by this player                                               |
+| %factionsuuid_player_deaths%         | Deaths by this player                                              |
+| %factionsuuid_player_role%           | Player's faction role                                              |
+| %factionsuuid_player_role_name%      | Player's faction role's name                                       |
+| %factionsuuid_player_map_#%          | Sidebar map (replace # with row number starting with 1)            |
 
 ### Factions
 
@@ -104,3 +106,6 @@ standing inside at the moment it is queried.
 | %factionsuuid_faction_dtr_frozen_time%         | Time remaining in frozen state (configure in main.conf) or blank if not frozen |
 | %factionsuuid_faction_tnt_balance%             | TNT bank balance                                                               |
 | %factionsuuid_faction_tnt_max_balance%         | Maximum TNT bank balance                                                       |
+| %factionsuuid_faction_shield_active%           | If the shield is active (customizable in translations.conf)                    |
+| %factionsuuid_faction_shield_status%           | Shield's current status (customizable in translations.conf)                    |
+| %factionsuuid_faction_shield_remaining%        | Time remaining on the shield                                                   |

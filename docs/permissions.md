@@ -33,6 +33,7 @@ base command and clicking the text within to add/remove/reorder selectors.
 | Action      | Description                                                                          |
 |-------------|--------------------------------------------------------------------------------------|
 | ban         | Can ban others from the faction                                                      |
+| beacon      | Can receive beacon effects in faction territory (requires beacon control upgrade)    |
 | build       | Can build in faction territory (while not raidable)                                  |
 | button      | Use buttons in faction territory (while not raidable)                                |
 | container   | Use containers in faction territory (while not raidable)                             |
@@ -41,13 +42,14 @@ base command and clicking the text within to add/remove/reorder selectors.
 | door        | Use doors in faction territory (while not raidable)                                  |
 | economy     | Can access faction economy                                                           |
 | fly         | Can fly in faction territory                                                         |
-| frost       | Can frost walk in faction territory (while not raidable)                             |
+| frostwalk   | Can frost walk in faction territory (while not raidable)                             |
 | home        | Can visit the faction home                                                           |
 | invite      | Able to invite others to the faction                                                 |
 | item        | Use items in faction territory (while not raidable)                                  |
 | kick        | Can kick faction members                                                             |
 | lever       | Use levers in faction territory (while not raidable)                                 |
-| pain        | Allows building/destroying in faction territory but causes pain (while not raidable) |
+| listclaims  | Can list the faction's claims                                                        |
+| painbuild   | Allows building/destroying in faction territory but causes pain (while not raidable) |
 | plate       | Can interact with pressure plates                                                    |
 | promote     | Can promote members up to their own role within the faction                          |
 | sethome     | Can set the faction home                                                             |

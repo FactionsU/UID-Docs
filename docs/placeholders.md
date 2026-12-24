@@ -87,6 +87,7 @@ Note: Usually this tag is `<player>` but in chat is `<sender>` instead.
 | `<faction:dtr_frozen_time>`       | DTR freeze timer                                                                                    |
 | `<faction:raidable>`              | If the faction is raidable based on DTR or power                                                    |
 | `<faction:bank_balance>`          | Faction bank balance                                                                                |
+| `<faction:rent>`                  | Faction's current daily rent (zero if rent is disabled)                                             |
 | `<faction:tnt_bank_balance>`      | Faction TNT Bank balance                                                                            |
 | `<faction:tnt_bank_max>`          | Faction TNT Bank max balance                                                                        |
 | `<faction:allies_count>`          | Number of allies                                                                                    |
