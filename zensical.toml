@@ -3,11 +3,12 @@ site_name = "FactionsUUID"
 site_description = "Premium Factions for premium people."
 site_author = "MOSS"
 site_url = "https://factions.support/"
+strict = true
 
 repo_name = "Support Discord"
 repo_url = "https://discord.gg/PHpuzZS"
 
-copyright = "Copyright &copy; 2019-2026"
+copyright = "Copyright &copy; 2019-2027"
 
 extra_css = [
   "stylesheets/dark_theme.css",
@@ -63,7 +64,7 @@ primary = "green"
 accent = "light green"
 
 [project.extra]
-fuuidversion = "4.7.0"
+fuuidversion = "4.7.3"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/discord"
@@ -94,3 +95,4 @@ permalink = true
 [project.markdown_extensions.zensical.extensions.macros]
 
 [project.plugins.search]
+[project.plugins.social]

@@ -28,13 +28,17 @@ Factions spend money to purchase leveled upgrades that grant lasting perks.
 * **Max Member Boost**
     * +X members allowed.
 * **Max Power Boost**
-    * +X maximum allowed cumulative power for the faction.
+    * +X maximum allowed cumulative power for the faction, to exceed the config-set cap.
+* **Member Max Power Boost**
+    * Boosts max power of all faction members. 
 * **Mob Drop Boost**
     * Mobs killed in your territory have an X% chance to drop Y times the loot.
 * **Mob Experience Boost**
     * +X% extra experience from mobs killed in your territory.
 * **No Hunger Loss**
     * Members do not lose hunger while in your territory.
+* **Power Boost**
+    * Boost to faction power and max power.
 * **Power Regeneration Boost**
     * +X% boost to regen rate.
 * **Power Loss Reduction**
